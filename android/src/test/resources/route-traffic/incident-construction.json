@@ -1,0 +1,106 @@
+{
+    "ok": true,
+    "time": "now",
+    "distance_m": 689.3,
+    "congestion": [
+        "low",
+        "moderate",
+        "severe",
+        "severe"
+    ],
+    "spans": [
+        {
+            "from_m": 0,
+            "to_m": 174.9,
+            "level": "low"
+        },
+        {
+            "from_m": 174.9,
+            "to_m": 382.6,
+            "level": "moderate"
+        },
+        {
+            "from_m": 382.6,
+            "to_m": 689.3,
+            "level": "severe"
+        }
+    ],
+    "index_spans": [
+        {
+            "from_index": 0,
+            "to_index": 1,
+            "level": "low",
+            "distance_m": 174.9
+        },
+        {
+            "from_index": 1,
+            "to_index": 2,
+            "level": "moderate",
+            "distance_m": 70.4
+        },
+        {
+            "from_index": 2,
+            "to_index": 4,
+            "level": "severe",
+            "distance_m": 444
+        }
+    ],
+    "closures": [],
+    "incidents": [
+        {
+            "type": "construction",
+            "title": "Construction zone",
+            "text": "Road work on Mai Chí Thọ",
+            "until": null,
+            "updated": "2026-11-19T13:25:46.852Z",
+            "lat": 10.794854,
+            "lng": 106.751977,
+            "at_m": 477.3,
+            "distance_from_route_m": 0.7,
+            "end_at_m": 477.3
+        }
+    ],
+    "summary": {
+        "low_km": 0.175,
+        "moderate_km": 0.208,
+        "heavy_km": 0,
+        "severe_km": 0.307,
+        "closed_km": 0,
+        "unknown_km": 0
+    },
+    "updated_at": "2026-12-15T03:11:09.205Z",
+    "source": {
+        "zoom": 17,
+        "tiles": 6,
+        "tiles_from_cache": 0,
+        "tiles_failed": 0,
+        "google_requests": 1,
+        "layers": [
+            {
+                "traffic": "live",
+                "zoom": 17,
+                "tiles": 6,
+                "tiles_from_cache": 0,
+                "tiles_failed": 0,
+                "google_requests": 1
+            }
+        ]
+    },
+    "data_spans": [
+        {
+            "from_m": 0,
+            "to_m": 689.3,
+            "zoom": 17,
+            "step_m": 10,
+            "traffic": "live"
+        }
+    ],
+    "options": {
+        "fast": true,
+        "fine_km": 10,
+        "mid_zoom": 15,
+        "mid_step_m": 30,
+        "live_km": null,
+        "eta_speed_kmh": 50
+    }
+}

@@ -1,0 +1,166 @@
+{
+    "ok": true,
+    "time": "now",
+    "distance_m": 460.4,
+    "congestion": [
+        "low",
+        "moderate",
+        "moderate",
+        "severe",
+        "severe",
+        "severe",
+        "severe",
+        "severe",
+        "severe",
+        "severe",
+        "heavy",
+        "low",
+        "low",
+        "low"
+    ],
+    "spans": [
+        {
+            "from_m": 0,
+            "to_m": 44.8,
+            "level": "low"
+        },
+        {
+            "from_m": 44.8,
+            "to_m": 96.9,
+            "level": "moderate"
+        },
+        {
+            "from_m": 96.9,
+            "to_m": 131.3,
+            "level": "severe"
+        },
+        {
+            "from_m": 131.3,
+            "to_m": 377.1,
+            "level": "closed"
+        },
+        {
+            "from_m": 377.1,
+            "to_m": 394.3,
+            "level": "heavy"
+        },
+        {
+            "from_m": 394.3,
+            "to_m": 460.4,
+            "level": "low"
+        }
+    ],
+    "index_spans": [
+        {
+            "from_index": 0,
+            "to_index": 1,
+            "level": "low",
+            "distance_m": 44.8
+        },
+        {
+            "from_index": 1,
+            "to_index": 3,
+            "level": "moderate",
+            "distance_m": 42.6
+        },
+        {
+            "from_index": 3,
+            "to_index": 4,
+            "level": "severe",
+            "distance_m": 38.2
+        },
+        {
+            "from_index": 4,
+            "to_index": 10,
+            "level": "closed",
+            "distance_m": 243
+        },
+        {
+            "from_index": 10,
+            "to_index": 11,
+            "level": "heavy",
+            "distance_m": 25.7
+        },
+        {
+            "from_index": 11,
+            "to_index": 14,
+            "level": "low",
+            "distance_m": 66.2
+        }
+    ],
+    "closures": [
+        {
+            "from_index": 4,
+            "to_index": 10
+        }
+    ],
+    "incidents": [
+        {
+            "type": "construction",
+            "title": "Construction zone",
+            "text": "Road work on Cách Mạng Tháng Tám",
+            "until": "Construction ends 2028",
+            "updated": "2026-12-11T21:14:43.581Z",
+            "lat": 10.786375,
+            "lng": 106.665516,
+            "at_m": 256,
+            "distance_from_route_m": 11.2,
+            "end_at_m": 256
+        },
+        {
+            "type": "road_closed",
+            "title": "Road closed",
+            "text": "Road closure on Cách Mạng Tháng Tám",
+            "until": "Closed until 2028",
+            "updated": "2026-12-11T21:14:56.243Z",
+            "lat": 10.786375,
+            "lng": 106.665516,
+            "at_m": 256,
+            "distance_from_route_m": 11.2,
+            "end_at_m": 256
+        }
+    ],
+    "summary": {
+        "low_km": 0.111,
+        "moderate_km": 0.052,
+        "heavy_km": 0.017,
+        "severe_km": 0.034,
+        "closed_km": 0.246,
+        "unknown_km": 0
+    },
+    "updated_at": "2026-12-15T03:24:38.732Z",
+    "source": {
+        "zoom": 17,
+        "tiles": 3,
+        "tiles_from_cache": 0,
+        "tiles_failed": 0,
+        "google_requests": 1,
+        "layers": [
+            {
+                "traffic": "live",
+                "zoom": 17,
+                "tiles": 3,
+                "tiles_from_cache": 0,
+                "tiles_failed": 0,
+                "google_requests": 1
+            }
+        ]
+    },
+    "data_spans": [
+        {
+            "from_m": 0,
+            "to_m": 460.4,
+            "zoom": 17,
+            "step_m": 10,
+            "traffic": "live"
+        }
+    ],
+    "options": {
+        "fast": true,
+        "fine_km": 10,
+        "mid_zoom": 15,
+        "mid_step_m": 30,
+        "live_km": null,
+        "eta_speed_kmh": 50
+    }
+}
